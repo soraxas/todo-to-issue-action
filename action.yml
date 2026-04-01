@@ -1,6 +1,6 @@
-name: 'TODO to Issue'
+name: 'TODO to Issue native'
 description: 'Converts IDE TODO comments to GitHub issues'
-author: 'Alastair Mooney'
+author: 'Tin Lai'
 runs:
   using: 'composite'
   steps:
